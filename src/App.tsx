@@ -9,6 +9,7 @@ import Shop from "./pages/Shop";
 import Merch from "./pages/Merch";
 import Wholesale from "./pages/Wholesale";
 import ProductDetail from "./pages/ProductDetail";
+import Offers from "./pages/Offers";
 import NotFound from "./pages/NotFound";
 import ChatWidget from "./components/ChatWidget";
 
@@ -23,6 +24,7 @@ const AppContent = () => {
       <Route path="/merch" element={<Merch />} />
       <Route path="/wholesale" element={<Wholesale />} />
       <Route path="/product/:handle" element={<ProductDetail />} />
+      <Route path="/offers" element={<Offers />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   );
