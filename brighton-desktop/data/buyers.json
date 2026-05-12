@@ -1,0 +1,1087 @@
+[
+  {
+    "id": 280,
+    "account_name": "280-AJC International- Atlanta, GA",
+    "account_city": "Atlanta, GA",
+    "quote_to_city": "Atlanta, GA",
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Nuggets",
+      "Ready to Cook-Chunks",
+      "Ready to Cook-Fillet",
+      "Raw-Whole Birds",
+      "Raw-Fillet",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Wings",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Diced",
+      "Raw-Wings",
+      "Ready to Cook-Patties",
+      "Raw-Parts"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1",
+      "Plant Grade",
+      "Miscut"
+    ]
+  },
+  {
+    "id": 363,
+    "account_name": "363-Alison's Pantry- Pleasant Grove, UT",
+    "account_city": "Pleasant Grove, UT",
+    "quote_to_city": "Pleasant Grove, UT",
+    "owner": null,
+    "product_groups": [
+      "Ready to Cook-Bacon",
+      "Fully Cooked-Bacon",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Fillet",
+      "Raw-Drumsticks",
+      "Fully Cooked-Diced",
+      "Fully Cooked-Patties",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Chunks"
+    ],
+    "quality_tiers": [
+      "Plant Grade",
+      "Retail Grade",
+      "#2",
+      "#1"
+    ]
+  },
+  {
+    "id": 411,
+    "account_name": "411-Alpine Foods, Inc.- Burnsville, MN",
+    "account_city": "Burnsville, MN",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Wings",
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Fillet"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 851,
+    "account_name": "851-Bally Plus- Garland, TX",
+    "account_city": "Garland, TX",
+    "quote_to_city": "Garland, TX",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Chunks",
+      "Ready to Cook-Tenders"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 906,
+    "account_name": "906-Barry Food Sales/Green Valley Foods- Blue Bell, PA",
+    "account_city": "Blue Bell, PA",
+    "quote_to_city": "Collingdale, PA",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Drumsticks",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Parts",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Chunks",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Patties",
+      "Fully Cooked-Diced"
+    ],
+    "quality_tiers": [
+      "#1",
+      "#2",
+      "Plant Grade"
+    ]
+  },
+  {
+    "id": 1131,
+    "account_name": "1131-Big Daddy Foods",
+    "account_city": null,
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Raw-Wings",
+      "Raw-Fillet",
+      "Fully Cooked-Hot Dogs",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Wings",
+      "Ready to Cook-Popcorn",
+      "Ready to Cook-Tenders"
+    ],
+    "quality_tiers": [
+      "Miscut",
+      "#2",
+      "Plant Grade",
+      "#1"
+    ]
+  },
+  {
+    "id": 1369,
+    "account_name": "1369-Brighton Group",
+    "account_city": null,
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Tenders",
+      "Ready to Cook-Chunks",
+      "Ready to Cook-Fillet"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 1443,
+    "account_name": "1443-BSI- Grand Prairie, TX",
+    "account_city": "Grand Prairie, TX",
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Tenders",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Fillet"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1"
+    ]
+  },
+  {
+    "id": 1712,
+    "account_name": "1712-Cardinal Foods, LLC- Secaucus, NJ",
+    "account_city": "Secaucus, NJ",
+    "quote_to_city": "Secaucus, NJ",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Wings",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Fillet",
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Diced",
+      "Fully Cooked-Chunks"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1"
+    ]
+  },
+  {
+    "id": 1807,
+    "account_name": "1807-Catalina Finer Foods Corp.- Tampa, FL",
+    "account_city": "Tampa, FL",
+    "quote_to_city": "Tampa, FL",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Diced",
+      "Fully Cooked-Strips"
+    ],
+    "quality_tiers": [
+      "Plant Grade",
+      "#1",
+      "#2"
+    ]
+  },
+  {
+    "id": 1859,
+    "account_name": "1859-D Breck Sales/CenCal Foods- Fresno, CA",
+    "account_city": "Fresno, CA",
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Raw-Ground Meat",
+      "Raw-Breasts"
+    ],
+    "quality_tiers": [
+      "Plant Grade"
+    ]
+  },
+  {
+    "id": 2396,
+    "account_name": "2396-Costas Provisions Corp.- Boston, MA",
+    "account_city": "Boston, MA",
+    "quote_to_city": "Boston, MA",
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Fillet"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 2455,
+    "account_name": "2455-Crescent Packing Corporation- Farmingdale, NY",
+    "account_city": "Farmingdale, NY",
+    "quote_to_city": "Farmingdale, NY",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Patties",
+      "Fully Cooked-Diced",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Drumsticks",
+      "Fully Cooked-Wings",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Nuggets",
+      "Raw-Parts",
+      "Fully Cooked-Chunks",
+      "Ready to Cook-Parts",
+      "Fully Cooked-Parts",
+      "Fully Cooked-Diced/Strips"
+    ],
+    "quality_tiers": [
+      "#1",
+      "#2",
+      "Plant Grade"
+    ]
+  },
+  {
+    "id": 2799,
+    "account_name": "2799-Denver Wholesale Foods, LLC- Ephrata, PA",
+    "account_city": "Ephrata, PA",
+    "quote_to_city": "Ephrata, PA",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Thighs",
+      "Fully Cooked-Wings",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Chunks",
+      "Ready to Cook-Popcorn",
+      "Raw-Wings"
+    ],
+    "quality_tiers": [
+      "#1",
+      "Retail Grade",
+      "#2"
+    ]
+  },
+  {
+    "id": 2998,
+    "account_name": "2998-Doven Foods- Miami, FL",
+    "account_city": "Miami, FL",
+    "quote_to_city": "Miami, FL",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Nuggets",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Patties"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1"
+    ]
+  },
+  {
+    "id": 3012,
+    "account_name": "3012-Driscoll Foods- Clifton, NJ",
+    "account_city": "Clifton, NJ",
+    "quote_to_city": "Wayne, NJ",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Patties",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Diced",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Wings",
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Pulled/Shredded Meet",
+      "Fully Cooked-Strips",
+      "Fully Cooked-Chunks",
+      "Ready to Cook-Wings",
+      "Fully Cooked-Popcorn"
+    ],
+    "quality_tiers": [
+      "#1",
+      "#2"
+    ]
+  },
+  {
+    "id": 3120,
+    "account_name": "3120-Eastern Quality Foods",
+    "account_city": null,
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Chunks",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Tenders"
+    ],
+    "quality_tiers": [
+      "#1",
+      "#2"
+    ]
+  },
+  {
+    "id": 3395,
+    "account_name": "3395-Fair Market, Inc.- Wentzville, MO",
+    "account_city": "Wentzville, MO",
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Sausages",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Wings",
+      "Ready to Cook-Fillet",
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Nuggets"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1"
+    ]
+  },
+  {
+    "id": 4059,
+    "account_name": "4059-FSM Foods International, Inc.- Deerfield Beach, FL",
+    "account_city": "Deerfield Beach, FL",
+    "quote_to_city": "Deerfield Beach, FL",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Strips",
+      "Ready to Cook-Wings",
+      "Fully Cooked-Drumsticks",
+      "Fully Cooked-Patties",
+      "Fully Cooked-Diced",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Ground Meat",
+      "Ready to Cook-Nuggets",
+      "Ready to Cook-Tenders"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1",
+      "Retail Grade"
+    ]
+  },
+  {
+    "id": 4385,
+    "account_name": "4385-Good Source Solutions, Inc.- Carlsbad, CA",
+    "account_city": "Carlsbad, CA",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Chunks"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 4498,
+    "account_name": "4498-Greater Baton Rouge Food Bank Inc- Baton Rouge, LA",
+    "account_city": "Baton Rouge, LA",
+    "quote_to_city": "Baton Rouge, LA",
+    "owner": null,
+    "product_groups": [
+      "Raw-Whole Birds",
+      "Raw-Leg Quarters",
+      "Raw-Drumsticks"
+    ],
+    "quality_tiers": [
+      "Retail Grade",
+      "A Grade",
+      "#2",
+      "Plant Grade"
+    ]
+  },
+  {
+    "id": 4759,
+    "account_name": "4759-Hart Food Products Inc- Paramount, CA",
+    "account_city": "Paramount, CA",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Ready to Cook-Chunks",
+      "Ready to Cook-Tenders"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 5266,
+    "account_name": "5266-Interra International Inc.- Atlanta, GA",
+    "account_city": "Atlanta, GA",
+    "quote_to_city": "Laredo, TX",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Fillet",
+      "Raw-Breasts",
+      "Fully Cooked-Parts",
+      "Ready to Cook-Nuggets",
+      "Fully Cooked-Drumsticks",
+      "Raw-Wings",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Chunks",
+      "Raw-Fillet"
+    ],
+    "quality_tiers": [
+      "#2",
+      "Miscut",
+      "Plant Grade",
+      "#1"
+    ]
+  },
+  {
+    "id": 5433,
+    "account_name": "5433-Jamac Frozen Food Corp- Jersey City, NJ",
+    "account_city": "Jersey City, NJ",
+    "quote_to_city": "Jersey City, NJ",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Diced",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Patties",
+      "Ready to Cook-Nuggets",
+      "Ready to Cook-Fillet",
+      "Raw-Leg Quarters",
+      "Fully Cooked-Deli Meats",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Drumsticks",
+      "Fully Cooked-Tenders",
+      "Raw-Drumsticks",
+      "Fully Cooked-Nuggets",
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Breasts",
+      "Fully Cooked-Strips",
+      "Fully Cooked-Parts",
+      "Raw-Breasts",
+      "Fully Cooked-Diced/Strips",
+      "Fully Cooked-Pulled/Shredded Meet",
+      "Fully Cooked-Popcorn"
+    ],
+    "quality_tiers": [
+      "#1",
+      "Retail Grade",
+      "Plant Grade",
+      "#2"
+    ]
+  },
+  {
+    "id": 5780,
+    "account_name": "5780-Kern Food Distributing Inc- Brooksville, KY",
+    "account_city": "Brooksville, KY",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Nuggets"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 6043,
+    "account_name": "6043-Lamex Foods Inc.- Boston, MA",
+    "account_city": "Boston, MA",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Wings",
+      "Ready to Cook-Tenders",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Patties",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Popcorn"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 6736,
+    "account_name": "6736-Mclain Foods, Inc.- Saint Petersburg, FL",
+    "account_city": "Saint Petersburg, FL",
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Wings",
+      "Ready to Cook-Fillet",
+      "Ready to Cook-Nuggets",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Fillet",
+      "Raw-Fillet",
+      "Ready to Cook-Wings",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Chunks",
+      "Ready to Cook-Tenders",
+      "Ready to Cook-Patties",
+      "Fully Cooked-Patties",
+      "Fully Cooked-Popcorn"
+    ],
+    "quality_tiers": [
+      "#1",
+      "Plant Grade",
+      "#2"
+    ]
+  },
+  {
+    "id": 7036,
+    "account_name": "7036-Milo Wholesale & Distributor- Hialeah, FL",
+    "account_city": "Hialeah, FL",
+    "quote_to_city": "Hialeah, FL",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Patties",
+      "Fully Cooked-Wings",
+      "Raw-Leg Meat",
+      "Ready to Cook-Fillet",
+      "Ready to Cook-Nuggets",
+      "Fully Cooked-Parts",
+      "Fully Cooked-Fillet",
+      "Raw-Fillet",
+      "Ready to Cook-Thighs",
+      "Raw-Thighs",
+      "Raw-Trim Meat",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Breasts",
+      "Raw-Tenders",
+      "Fully Cooked-Strips",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Diced/Strips",
+      "Fully Cooked-Nuggets",
+      "Fully Cooked-Diced",
+      "Fully Cooked-Pulled/Shredded Meet",
+      "Fully Cooked-Drums & Thigh Mix",
+      "Fully Cooked-Drumsticks"
+    ],
+    "quality_tiers": [
+      "#1",
+      "#2",
+      "Plant Grade",
+      "Miscut"
+    ]
+  },
+  {
+    "id": 7061,
+    "account_name": "7061-Minnesota Gold Meats- Waite Park, MN",
+    "account_city": "Waite Park, MN",
+    "quote_to_city": "Waite Park, MN",
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Wings",
+      "Fully Cooked-Chunks"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 7077,
+    "account_name": "7077-Mission Driven Foods- Houston, TX",
+    "account_city": "Houston, TX",
+    "quote_to_city": "Dallas, TX",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Chunks"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 7094,
+    "account_name": "7094-MJ Kellner Foodservice- Springfield, IL",
+    "account_city": "Springfield, IL",
+    "quote_to_city": "Springfield, IL",
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Wings"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 7365,
+    "account_name": "7365-Natural Choice Foods Inc.- Comstock Park, MI",
+    "account_city": "Comstock Park, MI",
+    "quote_to_city": "Comstock Park, MI",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Tenders"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 7592,
+    "account_name": "7592-Northside International",
+    "account_city": null,
+    "quote_to_city": "McAllen, TX",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Chunks"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1"
+    ]
+  },
+  {
+    "id": 7622,
+    "account_name": "7622-Novick Brothers Corp.- Philadelphia, PA",
+    "account_city": "Philadelphia, PA",
+    "quote_to_city": "Philadelphia, PA",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Diced",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Strips",
+      "Raw-Ground Meat",
+      "Fully Cooked-Fillet"
+    ],
+    "quality_tiers": [
+      "#1",
+      "#2",
+      "Plant Grade"
+    ]
+  },
+  {
+    "id": 7895,
+    "account_name": "7895-PAK Quality Foods- San Angelo, TX",
+    "account_city": "San Angelo, TX",
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Wings",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Popcorn",
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Tenders"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 8130,
+    "account_name": "8130-PFG  - Johnson City- Johnson City, TN",
+    "account_city": "Johnson City, TN",
+    "quote_to_city": "Johnson City, TN",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Chunks"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 8360,
+    "account_name": "8360-Poultry Direct- Fort Smith, AR",
+    "account_city": "Fort Smith, AR",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Chunks",
+      "Ready to Cook-Tenders",
+      "Ready to Cook-Chunks"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 8441,
+    "account_name": "8441-Prime Food Sales, Inc.- Port Washington, NY",
+    "account_city": "Port Washington, NY",
+    "quote_to_city": "Port Washington, NY",
+    "owner": null,
+    "product_groups": [
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Wings",
+      "Ready to Cook-Fillet"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 8511,
+    "account_name": "8511-Protein Associates LLC",
+    "account_city": null,
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Raw-Whole Birds",
+      "Ready to Cook-Nuggets"
+    ],
+    "quality_tiers": [
+      "Plant Grade",
+      "#2"
+    ]
+  },
+  {
+    "id": 9155,
+    "account_name": "9155-Saint Pete Free Clinic- St. Petersburg, FL",
+    "account_city": "St. Petersburg, FL",
+    "quote_to_city": "Saint Petersburg, FL",
+    "owner": null,
+    "product_groups": [
+      "Raw-Drumsticks",
+      "Ready to Cook-Ground Meat",
+      "Raw-Leg Quarters",
+      "Raw-Ground Meat"
+    ],
+    "quality_tiers": [
+      "Plant Grade",
+      "Retail Grade",
+      "#1",
+      "#2"
+    ]
+  },
+  {
+    "id": 9463,
+    "account_name": "9463-Sharp Shopper, Inc.- Ephrata, PA",
+    "account_city": "Ephrata, PA",
+    "quote_to_city": "Ephrata, PA",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Popcorn",
+      "Ready to Cook-Tenders",
+      "Raw-Wings",
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Patties",
+      "Ready to Cook-Popcorn",
+      "Ready to Cook-Patties"
+    ],
+    "quality_tiers": [
+      "#2",
+      "#1",
+      "Miscut"
+    ]
+  },
+  {
+    "id": 9710,
+    "account_name": "9710-Southeast Protein Purveyors- Auburndale, FL",
+    "account_city": "Auburndale, FL",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Tenders"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 9716,
+    "account_name": "9716-Southeastern Sales, Inc.- Chattanooga, TN",
+    "account_city": "Chattanooga, TN",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Ready to Cook-Chunks"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 10491,
+    "account_name": "10491-The Food Depot- Santa Fe, NM",
+    "account_city": "Santa Fe, NM",
+    "quote_to_city": "Santa Fe, NM",
+    "owner": null,
+    "product_groups": [
+      "Raw-Leg Quarters",
+      "Raw-Drumsticks"
+    ],
+    "quality_tiers": [
+      "Retail Grade",
+      "#2",
+      "Plant Grade",
+      "#1"
+    ]
+  },
+  {
+    "id": 10900,
+    "account_name": "10900-U.W. Provision Company, Inc.- Middleton, WI",
+    "account_city": "Middleton, WI",
+    "quote_to_city": "Middleton, WI",
+    "owner": null,
+    "product_groups": [
+      "Raw-Trim Meat",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Fillet",
+      "Raw-Thighs",
+      "Raw-Tenders",
+      "Raw-Offal",
+      "Fully Cooked-Patties",
+      "Ready to Cook-Thighs",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Popcorn"
+    ],
+    "quality_tiers": [
+      "#1",
+      "Plant Grade",
+      "#2"
+    ]
+  },
+  {
+    "id": 10915,
+    "account_name": "10915-USA Poultry, Import and Export Corp.- Miami, FL",
+    "account_city": "Miami, FL",
+    "quote_to_city": "Miami, FL",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Nuggets",
+      "Ready to Cook-Fillet",
+      "Ready to Cook-Patties",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Nuggets",
+      "Raw-Breasts",
+      "Raw-Drumsticks"
+    ],
+    "quality_tiers": [
+      "#2",
+      "Plant Grade",
+      "#1"
+    ]
+  },
+  {
+    "id": 11175,
+    "account_name": "11175-Vasha's Foods Ltd.",
+    "account_city": null,
+    "quote_to_city": "Pendergrass, GA",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Raw-Breasts",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Nuggets",
+      "Raw-Fillet",
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Fillet",
+      "Raw-Trim Meat",
+      "Ready to Cook-Nuggets",
+      "Ready to Cook-Chunks",
+      "Ready to Cook-Patties",
+      "Raw-Strips",
+      "Fully Cooked-Wings"
+    ],
+    "quality_tiers": [
+      "Plant Grade",
+      "#2",
+      "#1"
+    ]
+  },
+  {
+    "id": 11255,
+    "account_name": "11255-Vima Foods- New York, NY",
+    "account_city": "New York, NY",
+    "quote_to_city": "Miami, FL",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Nuggets"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 11458,
+    "account_name": "11458-West 25th Street Meat Market- Cleveland, OH",
+    "account_city": "Cleveland, OH",
+    "quote_to_city": "Cleveland, OH",
+    "owner": null,
+    "product_groups": [
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Nuggets",
+      "Fully Cooked-Strips",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Tenders",
+      "Raw-Wings",
+      "Fully Cooked-Diced"
+    ],
+    "quality_tiers": [
+      "#1",
+      "#2",
+      "Plant Grade"
+    ]
+  },
+  {
+    "id": 11602,
+    "account_name": "11602-Windy Hill Food Group- Santa Clarita, CA",
+    "account_city": "Santa Clarita, CA",
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Fillet",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Popcorn",
+      "Fully Cooked-Wings"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 12152,
+    "account_name": "12152-WIN Alimentos S.A. De C.V.",
+    "account_city": null,
+    "quote_to_city": "Laredo, TX",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Chunks",
+      "Fully Cooked-Chunks",
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Fillet",
+      "Ready to Cook-Tenders",
+      "Fully Cooked-Tenders",
+      "Ready to Cook-Nuggets"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 12153,
+    "account_name": "12153-TCF Foods- Cranston, RI",
+    "account_city": "Cranston, RI",
+    "quote_to_city": "Boston, MA",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Fillet"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 12362,
+    "account_name": "12362-RE Sales Solutions",
+    "account_city": null,
+    "quote_to_city": null,
+    "owner": null,
+    "product_groups": [
+      "Fully Cooked-Fillet",
+      "Ready to Cook-Tenders",
+      "Ready to Cook-Chunks",
+      "Ready to Cook-Fillet"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 12368,
+    "account_name": "12368-D&G Professional Enterprises (Scavuzzo's)- Overland Park, KS",
+    "account_city": "Overland Park, KS",
+    "quote_to_city": "Kansas City, KS",
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Ready to Cook-Fillet",
+      "Fully Cooked-Tenders",
+      "Fully Cooked-Wings",
+      "Fully Cooked-Chunks"
+    ],
+    "quality_tiers": [
+      "#2"
+    ]
+  },
+  {
+    "id": 12392,
+    "account_name": "12392-Avero Foods- Sheridan, WY",
+    "account_city": "Sheridan, WY",
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [
+      "Fully Cooked-Chunks",
+      "Raw-Wings"
+    ],
+    "quality_tiers": [
+      "#2",
+      "Plant Grade"
+    ]
+  },
+  {
+    "id": 12394,
+    "account_name": "12394-Horizon Food Group- Marietta, GA",
+    "account_city": "Marietta, GA",
+    "quote_to_city": null,
+    "owner": "Jay Lopez",
+    "product_groups": [],
+    "quality_tiers": [
+      "#2"
+    ]
+  }
+]
