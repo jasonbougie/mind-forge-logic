@@ -1,48 +1,50 @@
+## Goal
+Replace the dishonest before/after photo grid (same image in grayscale + color) on the homepage with an image-driven 3-step process section that builds trust without fabricating proof.
 
+## Context
+- Target section: `src/pages/Index.tsx` lines 291-339 (section 3c, "Before. After. Same dude.")
+- A text-only "How It Works" section already exists further down the page (lines 376-399: Shake It / Spray It / Own It with animated numbers).
+- The replacement must be visually distinct from that existing section — this one will be image-rich cards; the existing one is minimalist typographic steps.
 
-# AI Customer Support Chatbot for Dude Tan
+## Implementation Plan
 
-## What We're Building
+### 1. Reframe the section heading
+Change from "Before. After. Same dude." to a process-oriented headline:
+- Eyebrow: "THE PROCESS"
+- Headline: "Three steps. Two minutes. Even color."
+- Subhead: "No UV. No booth. No guesswork."
 
-A floating chat widget that appears on every page of your site. Customers can click it to open a chat window and ask questions about Dude Tan products, shipping, ingredients, how to use the tanner, etc. The AI will respond in the Dude Tan brand voice -- direct, slightly funny, like a real dude helping out.
+### 2. Build 3 image-driven step cards
+Replace the `grid-cols-2` fake-photo grid with a 3-column card layout (stacked on mobile):
 
-## How It Works
+- **Step 1 — PREP**: Use `dude-tan-bottle.png` or `product-bottle.jpg`. Label: "Shake the bottle." Body: "Three good shakes. The triple-bronzer formula is ready."
+- **Step 2 — APPLY**: Use `lifestyle-beach.jpg` or `hero-farmer-tan.jpg`. Label: "Spray it on." Body: "Hold 6 inches out. Two sweeps across chest and arms. Done in 30 seconds."
+- **Step 3 — RESULT**: Use `lifestyle-results.jpg`. Label: "Walk out even." Body: "Dries in 60 seconds. Matches your natural tone. Nobody knows."
 
-1. **Enable Lovable Cloud** -- this gives us a backend and the AI gateway (no extra API keys needed)
-2. **Create an Edge Function** (`supabase/functions/chat/index.ts`) that talks to the Lovable AI Gateway with a system prompt tuned to the Dude Tan brand voice and product knowledge
-3. **Build a floating chat widget** component that lives in the app layout, with streaming responses rendered in real-time
-4. **No database needed** -- conversations are session-only (no persistence unless you want it later)
+Card design:
+- Aspect-[4/3] image area at top of each card
+- Rounded corners, border using `--border`
+- Step number badge in `--accent` with `--accent-foreground`
+- Title in bold serif, body in muted text
+- Preserve `RevealSection` with staggered delay
 
-## Technical Details
+### 3. Remove the fake photo code
+Delete:
+- The two `img` elements using `heroBg` with grayscale/color trick
+- The "BEFORE" / "AFTER" absolute-positioned labels
+- The "Real customer photos coming soon" italic caption
 
-### Edge Function (`supabase/functions/chat/index.ts`)
-- System prompt with Dude Tan product info, FAQ answers, brand voice guidelines
-- Streams responses via SSE for real-time feel
-- Handles rate limits (429) and credit errors (402) gracefully
+### 4. Verify responsiveness
+- 3 columns on `md+`
+- Single column stacked on mobile with `gap-4`
+- Images use `object-cover` with explicit `width`/`height` to prevent CLS
 
-### Chat Widget Component (`src/components/ChatWidget.tsx`)
-- Floating button (bottom-right corner) with a chat icon
-- Expandable chat panel with message history
-- Streaming token-by-token rendering
-- Markdown support for formatted responses
-- Mobile responsive
-- Styled to match the vintage barbershop aesthetic (warm tones, serif accents)
+## Files to edit
+- `src/pages/Index.tsx` only
 
-### Integration
-- Added to `App.tsx` so it appears on every page
-- Uses `react-markdown` for rendering AI responses
-
-### System Prompt Will Include
-- Product details (spray-on sunless tanner for men, fixes farmer tan)
-- Brand voice rules (direct, funny, no spa/wellness language)
-- Common FAQs (how to apply, dry time, ingredients, shipping, returns)
-- Directs purchase questions to the shop page
-
-## Steps
-
-1. Enable Lovable Cloud and AI Gateway
-2. Create the `chat` edge function with brand-tuned system prompt
-3. Build the `ChatWidget` component with streaming support
-4. Install `react-markdown` for response rendering
-5. Add the widget to `App.tsx`
-
+## Acceptance criteria
+- [ ] No fake before/after images remain on the homepage
+- [ ] New section uses 3 real product/lifestyle images from existing `src/assets`
+- [ ] No duplicate content feel vs. the existing "How It Works" section further down
+- [ ] Fully responsive, preserves scroll-reveal animations
+- [ ] Copy matches Dude Tan voice (short, direct, slightly funny, no spa/wellness language)
