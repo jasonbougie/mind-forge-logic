@@ -8,7 +8,7 @@ import logo from "@/assets/dudetan-logo.png";
 import heroBg from "@/assets/hero-bg.jpg";
 import stepBottle from "@/assets/dude-tan-bottle.png";
 import stepApply from "@/assets/step-farmer-tan.jpg";
-import stepResult from "@/assets/lifestyle-results.jpg";
+import stepResult from "@/assets/step-tan-fixed.jpg";
 import { CartDrawer } from "@/components/CartDrawer";
 import { useInView } from "@/hooks/useInView";
 import { useScrollPosition } from "@/hooks/useScrollPosition";
