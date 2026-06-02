@@ -7,7 +7,7 @@ import { Star, ChevronLeft, ChevronRight } from "lucide-react";
 import logo from "@/assets/dudetan-logo.png";
 import heroBg from "@/assets/hero-bg.jpg";
 import stepBottle from "@/assets/dude-tan-bottle.png";
-import stepApply from "@/assets/lifestyle-beach.jpg";
+import stepApply from "@/assets/step-farmer-tan.jpg";
 import stepResult from "@/assets/lifestyle-results.jpg";
 import { CartDrawer } from "@/components/CartDrawer";
 import { useInView } from "@/hooks/useInView";
