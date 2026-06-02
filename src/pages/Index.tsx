@@ -6,6 +6,9 @@ import { toast } from "sonner";
 import { Star, ChevronLeft, ChevronRight } from "lucide-react";
 import logo from "@/assets/dudetan-logo.png";
 import heroBg from "@/assets/hero-bg.jpg";
+import stepBottle from "@/assets/dude-tan-bottle.png";
+import stepApply from "@/assets/lifestyle-beach.jpg";
+import stepResult from "@/assets/lifestyle-results.jpg";
 import { CartDrawer } from "@/components/CartDrawer";
 import { useInView } from "@/hooks/useInView";
 import { useScrollPosition } from "@/hooks/useScrollPosition";
@@ -288,53 +291,66 @@ const Index = () => {
         </div>
       </section>
 
-      {/* ── 3c. Before / After proof ── */}
+      {/* ── 3c. The Process — 3-step visual ── */}
       <section className="py-12 md:py-20 bg-background">
         <div className="container px-6 md:px-12">
           <RevealSection>
-            <p className="text-xs font-bold tracking-[0.3em] text-accent text-center mb-3">THE FIX</p>
+            <p className="text-xs font-bold tracking-[0.3em] text-accent text-center mb-3">THE PROCESS</p>
             <h2 className="text-3xl md:text-5xl font-bold text-foreground text-center mb-3">
-              Before. After. Same dude.
+              Three steps. Two minutes. Even color.
             </h2>
             <p className="text-center text-muted-foreground max-w-xl mx-auto mb-10">
-              Two sweeps. One minute. Farmer tan gone. No orange. No streaks. Nobody knows.
+              No UV. No booth. No guesswork.
             </p>
           </RevealSection>
 
-          <RevealSection delay={0.1}>
-            <div className="grid grid-cols-2 gap-3 md:gap-6 max-w-3xl mx-auto">
-              <div className="relative rounded-xl overflow-hidden border-2 border-border aspect-[3/4] bg-muted">
-                <img
-                  src={heroBg}
-                  alt="Before — visible farmer tan with darker forearms and pale chest"
-                  className="w-full h-full object-cover grayscale"
-                  loading="lazy"
-                  width={600}
-                  height={800}
-                />
-                <div className="absolute inset-0 bg-foreground/20" />
-                <span className="absolute top-3 left-3 text-[10px] md:text-xs font-bold tracking-[0.2em] bg-foreground text-background px-2 py-1 rounded">
-                  BEFORE
-                </span>
-              </div>
-              <div className="relative rounded-xl overflow-hidden border-2 border-accent aspect-[3/4] bg-muted">
-                <img
-                  src={heroBg}
-                  alt="After — even tan across chest, shoulders, and arms after using Dude Tan"
-                  className="w-full h-full object-cover"
-                  loading="lazy"
-                  width={600}
-                  height={800}
-                />
-                <span className="absolute top-3 left-3 text-[10px] md:text-xs font-bold tracking-[0.2em] bg-accent text-accent-foreground px-2 py-1 rounded">
-                  AFTER
-                </span>
-              </div>
-            </div>
-            <p className="text-center text-xs text-muted-foreground italic mt-4">
-              Real customer photos coming soon — submit yours to support@dudetan.shop.
-            </p>
-          </RevealSection>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            {[
+              {
+                num: "01",
+                img: stepBottle,
+                alt: "Dude Tan bottle ready to shake",
+                title: "Shake the bottle.",
+                desc: "Three good shakes. Triple-bronzer formula ready to go.",
+              },
+              {
+                num: "02",
+                img: stepApply,
+                alt: "Man applying Dude Tan spray outdoors",
+                title: "Spray it on.",
+                desc: "Hold 6 inches out. Two sweeps across chest and arms. 30 seconds, done.",
+              },
+              {
+                num: "03",
+                img: stepResult,
+                alt: "Even tan result across chest, shoulders, and arms",
+                title: "Walk out even.",
+                desc: "Dries in 60 seconds. Matches your natural tone. Nobody knows.",
+              },
+            ].map((step, i) => (
+              <RevealSection key={i} delay={i * 0.1}>
+                <div className="bg-card rounded-xl overflow-hidden border border-border card-hover h-full flex flex-col">
+                  <div className="relative aspect-[4/3] bg-muted overflow-hidden">
+                    <img
+                      src={step.img}
+                      alt={step.alt}
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                      width={600}
+                      height={450}
+                    />
+                    <span className="absolute top-3 left-3 text-xs font-bold tracking-[0.2em] bg-accent text-accent-foreground px-2.5 py-1 rounded">
+                      {step.num}
+                    </span>
+                  </div>
+                  <div className="p-5 md:p-6 flex-1">
+                    <h3 className="text-lg md:text-xl font-bold text-foreground mb-2">{step.title}</h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
+                  </div>
+                </div>
+              </RevealSection>
+            ))}
+          </div>
         </div>
       </section>
 
