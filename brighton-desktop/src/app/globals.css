@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --bg: #0f1115;
+  --surface: #161922;
+  --border: #262b38;
+  --text: #e9eaf2;
+  --muted: #8a8fa3;
+  --accent: #6aa9ff;
+  --good: #6ddc8a;
+  --warn: #ffcf6b;
+  --danger: #ff7f7f;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "SF Pro Text", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+button { font: inherit; }
+input, textarea, select { font: inherit; color: inherit; }
+table { width: 100%; border-collapse: collapse; }
